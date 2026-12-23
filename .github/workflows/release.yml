@@ -14,7 +14,7 @@ jobs:
       - name: Package
         run: |
           mkdir -p dist
-          cp css_client_mod.nut dist/
+          cp css_client_mod.nut. dist/css_client_mod.nut
           cd dist && zip -r ../css-client-mod.zip .
 
       - name: Create Release
